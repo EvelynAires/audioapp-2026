@@ -23,9 +23,9 @@ export default function AudioPlayer() {
   // Playlist
   const [tracks] = useState<Track[]>([
     { id: 1, title: "Música 1", artist: "Artista A", url: "/audio1.mp3" },
-    { id: 2, title: "Música 2", artist: "Artista B", url: "/audio1.mp3" },
+    { id: 2, title: "Música 2", artist: "Artista B", url: "/audio2.mp3" },
     { id: 3, title: "Música 3", artist: "Artista C", url: "/audio1.mp3" },
-    { id: 4, title: "Música 4", artist: "Artista D", url: "/audio1.mp3" },
+    { id: 4, title: "Música 4", artist: "Artista D", url: "/audio2.mp3" },
   ]);
 
   // Estados
